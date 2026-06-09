@@ -1,0 +1,9 @@
+# Source materials not included by default
+*.docx
+
+# Local extracted working files
+_extracted/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
